@@ -9,15 +9,14 @@ Voor deze workshop moesten we op 26 februari het bedrijf van Funda toe. Hier kre
 Als eerste moesten we naar de repository op Github
 [Repository Funda](https://github.com/larsdouweschuitema/workshop-frontend-minor)
 
-> Installeer node
-> Installeer yarn
-> Clone de repository en wijzig de route voor het bestand
+
+> Clone de repository en wijzig de route voor het bestand <br>
 > `git clone https://github.com/larsdouweschuitema/workshop-frontend-minor.git && cd workshop-frontend-minor`
 
-Installeer Yarn
+Installeer Yarn <br>
 `yarn install`
 
-Opstarten
+Opstarten <br>
 `yarn run dev`
 
 #### Funda; het bedrijf
