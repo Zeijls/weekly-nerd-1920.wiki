@@ -4,8 +4,6 @@
 
 De eerste Weekly Nerd werd gegeven door Hidde de Vries op 13 februari op de HvA. Hij is op dit moment een freelancer en oud collega van Vasilis.
 
-<details><summary>Hidde de Vries 13 februari</summary>
-
 #### Geweldig Grafisch ontwerp toepassen op het web
 
 Aan het begin van het college begon Hidde met een heleboel inspiratie vanuit oude schilders. Hidde vind het zonde dat we ons beperkt houden in het web. We kunnen zoveel gave iedeen bedenken, maar houden ons vaken binnen de lijntjes wat ieder bedrijf doet. Facebook spendeert bijvoorbeeld dagen aan het aanpassen van een icootje in de navigatiebalk, en kijkt of dit impact heeft. Hij vind dat onzin en wilt zich op het "wow-effect" van de gebruiker richten. Zodra de gebruiker dit effet voelt op jouw website zal het ten alle tijden beter blijven hangen.
@@ -37,4 +35,3 @@ Een aantal tips die hidde gaf tijdens zijn college:
 - [Jen Simons](https://jensimmons.com/)
 - [Flexbox Froggy](https://flexboxfroggy.com/)
 - [Grid Garden](https://cssgridgarden.com/)
-</details>
