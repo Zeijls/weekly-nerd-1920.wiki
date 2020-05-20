@@ -1,0 +1,42 @@
+### Funda Workshop
+
+#### Inleiding
+
+Voor deze workshop moesten we op 26 februari het bedrijf van Funda toe. Hier kregen we eerst een korte uitleg over het bedrijf en vervolgens moesten we aan de slag.
+
+#### Instaleren
+
+Als eerste moesten we naar de repository op Github
+[Repository Funda](https://github.com/larsdouweschuitema/workshop-frontend-minor)
+
+> Installeer node
+> Installeer yarn
+> Clone de repository en wijzig de route voor het bestand
+> `git clone https://github.com/larsdouweschuitema/workshop-frontend-minor.git && cd workshop-frontend-minor`
+
+Installeer Yarn
+`yarn install`
+
+Opstarten
+`yarn run dev`
+
+#### Funda; het bedrijf
+
+Aan het begin van de workshop kregen we een korte presentatie over het bedrijf zelf. Bij funda is de verdeling van Man en Vrouw 64/32. Ze zijn iedere dag bezig met het bouwen van nieuwe features en het verbeteren van de website. Hiervoor zijn er vershillende teams.
+
+#### De Workshop
+
+Voor de workshop had Funda een API aangemaakt met een vrij simpele website. Deze was gebouwt in VUE. De studenten werden opgedeeld in 5 teams, en kregen ieder een eigen feature van de website die we moesten verbeteren.
+
+Wij waren met 10 studenten team 2 en hadden de filter van de prijs in de sidebar. Een iemand was de projetleider en moest iedereen aansturen, en overleggen met de andere teams. Het verdelen van de taken was erg lastig omdat het in eerste instantie een hele kleine opdracht leek. Uiteindelijk hebben we 3 mensen op de stijling gezet. 3 studenten gingen uitzoeken hoe VUE precies werkt omdat niemand hier nog ervaring mee heeft. De laatste 4 studenten gingen de prijzen onderverdelen in categorien en het maken van een eventlistener voor het filteren.
+
+Het eerste half uur van de workshop verliep erg stroef. Dit kwam omdat het voor niemand precies duidelijk was hoe we het moesten aanpakken.
+
+Ik zat zelf in het groepje van de styling. Ik had heel veel errors in mijn terminal waardoor ik daar heel veel tijd aan verloren ben. Toen ik eindelijk aan het werk kon en wat styling wilde veranderen lukte mij dit alleen op de teksten. Als ik styling toepaste op de dropdown button kon de hele pagina niet meer laden en kreeg ik een nieuwe error in mijn terminal.
+
+Het grootste doel van de workshop was om merge conflicten te maken en deze samen met andere teams op te lossen. Zo ver waren wij helaas niet gekomen doordat de start heel stroef verliep en we eigenlijk te weinig tijd hadden om het werkend te maken.
+
+Ik heb voor deze workshop geen aantekeningen gemaakt omdat we vooral bezig waren met het schrijven van codes. Gelukkig zijn er wel foto's gemaakt:
+
+![Front-page](Sketchnote,Aantekningen/Funda/Funda1.jpg)
+![Front-page](Sketchnote,Aantekningen/Funda/Funda2.jpeg)
