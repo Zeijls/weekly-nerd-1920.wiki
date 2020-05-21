@@ -39,15 +39,17 @@ Dit is een relatief nieuwe benadering voor het renderen van websites en het werd
 
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="utf-8">
-    <title>Example Website</title>
-  </head>
-  <body>
-    <h1>My Website</h1>
-    <p>This is an example of my new website</p>
-    <a href="http://example.testsite.com/other.html.">Link</a>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <title>Example Website</title>
+</head>
+<body>
+  <div id="root">
+    <app></app>
+  </div>
+  <script src="https://vuejs.org"type="text/javascript"></script>
+  <script src="location/of/app.js"type="text/javascript"></script>
+</body>
 </html>
 
 ```
