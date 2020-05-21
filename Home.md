@@ -2,9 +2,9 @@ Welkom op mijn Weekly Nerd!
 
 ### Colleges en workshops
 
-1. [Geweldig Grafisch Ontwerp](https://github.com/Zeijls/weekly-nerd-1920/wiki/Geweldig-Grafisch-Ontwerp)
-2. [Funda Workshop](https://github.com/Zeijls/weekly-nerd-1920/wiki/Workshop-Funda)
-3. [Sanne t Hoofd](https://github.com/Zeijls/weekly-nerd-1920/wiki/Sanne-'t-Hoofd)
+* [Geweldig Grafisch Ontwerp](https://github.com/Zeijls/weekly-nerd-1920/wiki/Geweldig-Grafisch-Ontwerp)
+* [Funda Workshop](https://github.com/Zeijls/weekly-nerd-1920/wiki/Workshop-Funda)
+* [Sanne t Hoofd](https://github.com/Zeijls/weekly-nerd-1920/wiki/Sanne-'t-Hoofd)
 
 ### Artikelen
 * [Server side vs Client Side renderen](https://github.com/Zeijls/weekly-nerd-1920/wiki/Server-side-VS-Client-Side)
