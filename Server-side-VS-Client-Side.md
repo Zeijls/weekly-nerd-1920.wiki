@@ -45,6 +45,23 @@ Als je alleen met de bovenstaande code een verzoek indient bij de URL, krijgt u 
 
 Om dat op te lossen, plaatst u de volgende coderegels in het app.js-bestand.
 
+```js
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Example Website</title>
+  </head>
+  <body>
+    <h1>My Website</h1>
+    <p>This is an example of my new website</p>
+    <a href="http://example.testsite.com/other.html.">Link</a>
+  </body>
+</html>
+
+```
+
 <img width="913" alt="Screenshot 2020-05-21 at 11 55 03" src="https://user-images.githubusercontent.com/45422060/82547392-f26f5a80-9b59-11ea-84f4-e4f2733fceba.png">
 
 Als u nu de URL bezoekt, ziet u dezelfde inhoud als in het voorbeeld aan de serverside. Het belangrijkste verschil is dat als je op de link op de pagina klikt om meer inhoud te laden, de browser geen nieuw verzoek aan de server zal doen. Je geeft items weer met de browser, dus deze gebruikt in plaats daarvan JavaScript om de nieuwe inhoud te laden en Vue.js zorgt ervoor dat alleen de nieuwe inhoud wordt weergegeven. Al het andere wordt met rust gelaten.
