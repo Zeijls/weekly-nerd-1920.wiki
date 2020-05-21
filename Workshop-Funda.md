@@ -37,5 +37,5 @@ Het grootste doel van de workshop was om merge conflicten te maken en deze samen
 
 Ik heb voor deze workshop geen aantekeningen gemaakt omdat we vooral bezig waren met het schrijven van codes. Gelukkig zijn er wel foto's gemaakt:
 
-![Front-page](Sketchnote,Aantekningen/Funda/Funda1.jpg)
-![Front-page](Sketchnote,Aantekningen/Funda/Funda2.jpeg)
+<img width="365" alt="Screenshot 2020-05-21 at 11 46 30" src="https://user-images.githubusercontent.com/45422060/82546749-eb941800-9b58-11ea-9eca-8dc888507644.png">
+<img width="1341" alt="Screenshot 2020-05-21 at 11 46 55" src="https://user-images.githubusercontent.com/45422060/82546765-f189f900-9b58-11ea-942f-7d90f4ac4cc4.png">
