@@ -35,16 +35,6 @@ Wanneer ontwikkelaars praten over rendering aan de clientzijde, hebben ze het ov
 
 Dit is een relatief nieuwe benadering voor het renderen van websites en het werd pas echt populair toen JavaScript-bibliotheken het begonnen op te nemen in hun stijl van ontwikkeling. Enkele opvallende voorbeelden zijn Vue.js en React.js.
 
-<img width="916" alt="Screenshot 2020-05-21 at 11 54 57" src="https://user-images.githubusercontent.com/45422060/82547381-ef746a00-9b59-11ea-9235-038ba76f0275.png">
-
-Er zijn een aantal grote verschillen in de werking van client side renderen. Om te beginnen, in plaats van de inhoud in het HTML-bestand te hebben, heb je een container-div met een id van root. Je hebt ook twee scriptelementen direct boven de afsluitende body-tag. Een die de Vue.js JavaScript-bibliotheek laadt en een die een bestand met de naam app.js. laadt.
-
-Dit is radicaal anders dan het gebruik van server-side rendering omdat de server nu alleen verantwoordelijk is voor het laden van het kale minpuntje van de website. De belangrijkste boilerplate. Al het andere wordt afgehandeld door een JavaScript-bibliotheek aan de clientside, in dit geval Vue.js en aangepaste JavaScript-code.
-
-Als je alleen met de bovenstaande code een verzoek indient bij de URL, krijgt u een leeg scherm. Er hoeft niets te worden geladen omdat de daadwerkelijke inhoud moet worden weergegeven met JavaScript.
-
-Om dat op te lossen, plaatst u de volgende coderegels in het app.js-bestand.
-
 ```js
 
 <!DOCTYPE html>
@@ -61,6 +51,18 @@ Om dat op te lossen, plaatst u de volgende coderegels in het app.js-bestand.
 </html>
 
 ```
+
+<img width="916" alt="Screenshot 2020-05-21 at 11 54 57" src="https://user-images.githubusercontent.com/45422060/82547381-ef746a00-9b59-11ea-9235-038ba76f0275.png">
+
+Er zijn een aantal grote verschillen in de werking van client side renderen. Om te beginnen, in plaats van de inhoud in het HTML-bestand te hebben, heb je een container-div met een id van root. Je hebt ook twee scriptelementen direct boven de afsluitende body-tag. Een die de Vue.js JavaScript-bibliotheek laadt en een die een bestand met de naam app.js. laadt.
+
+Dit is radicaal anders dan het gebruik van server-side rendering omdat de server nu alleen verantwoordelijk is voor het laden van het kale minpuntje van de website. De belangrijkste boilerplate. Al het andere wordt afgehandeld door een JavaScript-bibliotheek aan de clientside, in dit geval Vue.js en aangepaste JavaScript-code.
+
+Als je alleen met de bovenstaande code een verzoek indient bij de URL, krijgt u een leeg scherm. Er hoeft niets te worden geladen omdat de daadwerkelijke inhoud moet worden weergegeven met JavaScript.
+
+Om dat op te lossen, plaatst u de volgende coderegels in het app.js-bestand.
+
+
 
 <img width="913" alt="Screenshot 2020-05-21 at 11 55 03" src="https://user-images.githubusercontent.com/45422060/82547392-f26f5a80-9b59-11ea-84f4-e4f2733fceba.png">
 
