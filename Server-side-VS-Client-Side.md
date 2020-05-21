@@ -54,8 +54,6 @@ Dit is een relatief nieuwe benadering voor het renderen van websites en het werd
 
 ```
 
-<img width="916" alt="Screenshot 2020-05-21 at 11 54 57" src="https://user-images.githubusercontent.com/45422060/82547381-ef746a00-9b59-11ea-9235-038ba76f0275.png">
-
 Er zijn een aantal grote verschillen in de werking van client side renderen. Om te beginnen, in plaats van de inhoud in het HTML-bestand te hebben, heb je een container-div met een id van root. Je hebt ook twee scriptelementen direct boven de afsluitende body-tag. Een die de Vue.js JavaScript-bibliotheek laadt en een die een bestand met de naam app.js. laadt.
 
 Dit is radicaal anders dan het gebruik van server-side rendering omdat de server nu alleen verantwoordelijk is voor het laden van het kale minpuntje van de website. De belangrijkste boilerplate. Al het andere wordt afgehandeld door een JavaScript-bibliotheek aan de clientside, in dit geval Vue.js en aangepaste JavaScript-code.
@@ -64,9 +62,38 @@ Als je alleen met de bovenstaande code een verzoek indient bij de URL, krijgt u 
 
 Om dat op te lossen, plaatst u de volgende coderegels in het app.js-bestand.
 
+```js
 
+var data = {
+        title:"My Website",
+        message:"This is an example of my new website"
+      }
+  Vue.component('app', {
+    template:
+    `
+    <div>
+    <h1>{{title}}</h1>
+    <p id="moreContent">{{message}}</p>
+    <a v-on:click='newContent'>Link</a>
+    </div>
+    `,
+    data: function() {
+      return data;
+    },
+    methods:{
+      newContent: function(){
+        var node = document.createElement('p');
+        var textNode = document.createTextNode('This is some more content from the other.html');
+        node.appendChild(textNode);
+        document.getElementById('moreContent').appendChild(node);
+      }
+    }
+  })
+  new Vue({
+    el: '#root',
+  });
 
-<img width="913" alt="Screenshot 2020-05-21 at 11 55 03" src="https://user-images.githubusercontent.com/45422060/82547392-f26f5a80-9b59-11ea-84f4-e4f2733fceba.png">
+```
 
 Als u nu de URL bezoekt, ziet u dezelfde inhoud als in het voorbeeld aan de serverside. Het belangrijkste verschil is dat als je op de link op de pagina klikt om meer inhoud te laden, de browser geen nieuw verzoek aan de server zal doen. Je geeft items weer met de browser, dus deze gebruikt in plaats daarvan JavaScript om de nieuwe inhoud te laden en Vue.js zorgt ervoor dat alleen de nieuwe inhoud wordt weergegeven. Al het andere wordt met rust gelaten.
 
