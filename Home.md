@@ -2,11 +2,11 @@ Welkom!
 
 ### Colleges en workshops
 
-1. [Geweldig Grafisch Ontwerp](#Geweldig-Grafisch-Ontwerp)
-2. [Funda Workshop](#Funda-Workshop)
-3. [Sanne t Hoofd](#Sanne-t-Hoofd)
+1. [Geweldig Grafisch Ontwerp](https://github.com/Zeijls/weekly-nerd-1920/wiki/Geweldig-Grafisch-Ontwerp)
+2. [Funda Workshop](https://github.com/Zeijls/weekly-nerd-1920/wiki/Workshop-Funda)
+3. [Sanne t Hoofd](https://github.com/Zeijls/weekly-nerd-1920/wiki/Sanne-'t-Hoofd)
 
 ### Artikelen
-* [Server side vs Client Side renderen](#Server-side-vs-Client-Side-renderen)
-* [Functional Programming](#Functional-Programming)
+* [Server side vs Client Side renderen](https://github.com/Zeijls/weekly-nerd-1920/wiki/Server-side-VS-Client-Side)
+* [Functional Programming](https://github.com/Zeijls/weekly-nerd-1920/wiki/Functional-Programming)
 
