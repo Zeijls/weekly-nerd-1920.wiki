@@ -1,4 +1,4 @@
-Welkom!
+Welkom op mijn Weekly Nerd!
 
 ### Colleges en workshops
 
