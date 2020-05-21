@@ -9,7 +9,7 @@ De eerste Weekly Nerd werd gegeven door Hidde de Vries op 13 februari op de HvA.
 Aan het begin van het college begon Hidde met een heleboel inspiratie vanuit oude schilders. Hidde vind het zonde dat we ons beperkt houden in het web. We kunnen zoveel gave iedeen bedenken, maar houden ons vaken binnen de lijntjes wat ieder bedrijf doet. Facebook spendeert bijvoorbeeld dagen aan het aanpassen van een icootje in de navigatiebalk, en kijkt of dit impact heeft. Hij vind dat onzin en wilt zich op het "wow-effect" van de gebruiker richten. Zodra de gebruiker dit effet voelt op jouw website zal het ten alle tijden beter blijven hangen.
 
 > "De neue typografie ~ Jan Tschichold" <br>
-<img width="385" alt="Screenshot 2020-05-21 at 11 42 31" src="https://user-images.githubusercontent.com/45422060/82546485-6dd00c80-9b58-11ea-9396-755175134484.png">
+<img width="385" alt="Screenshot 2020-05-21 at 11 42 31" src="https://user-images.githubusercontent.com/45422060/82546485-6dd00c80-9b58-11ea-9396-755175134484.png"> <br>
 
 Deze typografie is gemaakt voor het web. Vroeger waren letters en logo's van bedrijven heel sierlijk. Het moet goed leesbaar blijven dus in de afgelopen jaren zijn veel bedrijven hun huisstijl gaan versimpelen. De moderne tijden vragen functie boven vorm.
 
