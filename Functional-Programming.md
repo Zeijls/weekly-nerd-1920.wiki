@@ -213,7 +213,112 @@ De operator -> neemt de string en geeft deze door aan de trimfunctie. En dan wor
 
 #### Referentiële transparantie
 
+Het idee van functies als eersteklas entiteiten is dat functies ook als waarden worden behandeld en als gegevens worden gebruikt.
+In Clojure is het gebruikelijk om defn te gebruiken om functies te definiëren, maar dit is slechts syntactische suiker voor (def foo (fn ...)). fn retourneert de functie zelf. defn retourneert een var die naar een functieobject verwijst.
+Functioneert als eersteklas entiteiten kunnen:
+- Verwijzen vanuit constanten en variabelen
+- Doorgeven als een parameter aan andere functies
+- Retourneren als een resultaat van andere functies
+Het idee om functies als waarden te behandelen, en functies als data door te geven. Op deze manier kunnen we functies combineren met andere functies om nieuwe functies te creëren met nieuw gedrag.
+Stel je voor dat we een functie hebben die twee waarden optelt en dan de waarde verdubbelt. Iets zoals dit:
+
+```js
+(defn double-sum
+  [a b]
+  (* 2 (+ a b)))
+```
+
+Nu een functie die waarden aftrekt en het dubbele retourneert:
+```js
+(defn double-subtraction
+  [a b]
+  (* 2 (- a b)))
+```
+
+Deze functies hebben een vergelijkbare logica, maar het verschil is de operatorfuncties. Als we functies als waarden kunnen behandelen en als argumenten doorgeven, kunnen we een functie bouwen die de operatorfunctie ontvangt en deze binnen onze functie gebruiken. 
+
+```js
+(defn double-operator
+  [f a b]
+  (* 2 (f a b)))
+
+(double-operator + 3 1) ;; 8
+(double-operator - 3 1) ;; 4
+```
+
+Nu hebben we een f-argument en gebruiken het om a en b te verwerken. We hebben de + en - functies doorgegeven om te componeren met de dubbele-operatorfunctie en een nieuw gedrag te creëren.
+
+#### Higher order functions
+
+Wanneer we het hebben over functies van hogere orde, bedoelen we een functie die ofwel:
+* Een of meer functies als argumenten heeft
+* Of retourneert een functie als resultaat
+De dubbele-operatorfunctie die we hierboven hebben geïmplementeerd, is een functie van hogere orde, omdat er een operatorfunctie als argument voor nodig is en deze wordt gebruikt.
+
+Higher order functies kun je ontwikkelen met behulp van filter, map & reduce.
+
+##### Filter
+Er is een verzameling die we willen filteren op een attribuut. De filterfunctie geeft true of false terug. Als de callback-expressie waar is, zal de filterfunctie de onderstaande code uitvoeren. Als de expressie niet waar is doet hij niets.
+
+```js 
+var filterArray = function(x, coll) {
+  var resultArray = [];
+
+  for (var i = 0; i < coll.length; i++) {
+    if (coll[i] < x) {
+      resultArray.push(coll[i]);
+    }
+  }
+
+  return resultArray;
+}
+
+console.log(filterArray(3, [10, 9, 8, 2, 7, 5, 1, 3, 0])); // (3) [2, 1, 0]
+```
+
+##### Map
+Met behulp van de Map kun je data transformeren. 
+
+> The map method transforms a collection by applying a function to all of its elements and building a new collection from the returned values.
+
+Het hele idee is om een ​​bepaalde collectie om te zetten in een nieuwe collectie.
+
+```js
+var values = [1, 2, 3, -4, 5];
+
+for (var i = 0; i < values.length; i++) {
+  values[i] = Math.abs(values[i]);
+}
+
+console.log(values); // [1, 2, 3, 4, 5]
+```
+
+##### Reduce
+
+Het idee van reduce is om een ​​functie en een verzameling te ontvangen en geeft een waarde terug die is gecreëerd door de items te combineren.
+Een veelvoorkomend voorbeeld waar mensen over praten is om het totale bedrag van een bestelling te krijgen. Stel je voor dat je op amazon.com was en voegt product 1, 2, 3 en 4 toe aan het winkelwagentje (bestelling). Nu willen we het totale bedrag van de winkelwagen berekenen.
+Op een dwingende manier zouden we de bestellijst herhalen en elk productbedrag optellen tot het totale bedrag.
+
+```js
+
+var orders = [
+  { productTitle: "Product 1", amount: 10 },
+  { productTitle: "Product 2", amount: 30 },
+  { productTitle: "Product 3", amount: 20 },
+  { productTitle: "Product 4", amount: 60 }
+];
+
+var totalAmount = 0;
+
+for (var i = 0; i < orders.length; i++) {
+  totalAmount += orders[i].amount;
+}
+
+console.log(totalAmount); // 120
+```
 
 #### Interessante Bronnen
 
-- [Medium](https://medium.com/the-renaissance-developer/functional-programming-40dfe049461e)
+* [Functional Programming](https://medium.com/the-renaissance-developer/functional-programming-40dfe049461e)
+* [What is FP?](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0)
+* [Learning FB with JS](https://www.youtube.com/watch?v=e-5obm1G_FY)
