@@ -322,3 +322,4 @@ console.log(totalAmount); // 120
 * [Functional Programming](https://medium.com/the-renaissance-developer/functional-programming-40dfe049461e)
 * [What is FP?](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0)
 * [Learning FB with JS](https://www.youtube.com/watch?v=e-5obm1G_FY)
+* [Functional-light-programming](https://medium.com/@vincentkempers_/functional-light-programming-helped-me-a-lot-99856a9ac0ff)
