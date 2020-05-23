@@ -8,7 +8,7 @@ Tijdens de meesterproef wil ik hiermee aan de slag, maar het leek mij een goede 
 
 Functional programming is een stijl voor het bouwen van de structuur van je code.
 
-##### Pure functies
+#### Pure functies
 
 Een functie is puur zodra het aan de volgende eisen voldoet:
 
@@ -44,13 +44,13 @@ Nu geven we altijd de PI-waarde door als parameter aan de functie. Dus nu hebben
 - Voor de parameters radius = 10 & PI = 3,14 hebben we altijd hetzelfde resultaat: 314,0
 - Voor de parameters radius = 10 & PI = 42 hebben we altijd hetzelfde resultaat: 4200
 
-###### Bestanden Lezen
+#### Bestanden Lezen
 Als de functie externe bestanden kan lezen is het geen pure functie, omdat de content kan veranderen.
 
-###### Random number generator
+#### Random number generator
 Elke functie die afhankelijk is van een random nummer kan niet puur zijn. 
 
-###### Het veroorzaakt geen waarneembare bijwerkingen
+#### Het veroorzaakt geen waarneembare bijwerkingen
 
 Nu willen we een functie implementeren om een ​​geheel getal te ontvangen en de waarde te verhogen met 1.
 
@@ -69,7 +69,7 @@ counter ;; 2
 
 De counter waarde wordt met deze inpure functie ontvangen en verhoogd de waarde met 1.
 
-**Observatie:  ** Het veranderen van waardes binnen een functie wordt ontmoedigt binnen Functional Programming
+**Observatie:** Het veranderen van waardes binnen een functie wordt ontmoedigt binnen Functional Programming
 
 Nu wordt de functie in het globale object aangepast, maar hoe los je dit op binnen de scope. 
 
@@ -89,7 +89,7 @@ De counter waarde geeft 2 terug, maar de tellerwaarde is nog steeds hetzelfde. D
 Met de bovenstaande regels is iedere functie geisoleerd, en kan hij geen invloed uitoefenen op andere delen van het systeem. Pure functies zijn stabiel, consistent en voorspelbaar. Met dezelfde parameters geven de functies altijd hetzelfde resultaat. 
 
 
-###### Voordelen pure functies
+#### Voordelen pure functies
 Het is makkelijk om pure functies te testen met verschillende contexten. 
 * Gegeven een parameter A → verwacht dat de functie waarde B retourneert
 * Gegeven een parameter C → verwacht dat de functie waarde D retourneert
@@ -110,7 +110,7 @@ We ontvangen de nummerverzameling en gebruiken kaart met inc-functie om elk numm
 
 Voor de input [1 2 3 4 5] zou de verwachte output [2 3 4 5 6] zijn.
 
-###### Immutability
+#### Immutability
 > Unchanging over time or unable to be changed.
 
 Als je data niet kunt veranderen, kan de status niet veranderen nadat ze zijn aangemaakt. **Als je een object wil veranderen wat immutable is, kan dat niet.** In plaats daarvan kan je een nieuw object met de nieuwe waarde creëren.
@@ -211,7 +211,7 @@ Een andere oplossing is om de threading-macro te gebruiken. In principe kunnen w
 
 De operator -> neemt de string en geeft deze door aan de trimfunctie. En dan wordt het resultaat doorgegeven aan de functie voor kleine letters. En tot slot wordt het resultaat doorgegeven aan de vervangingsfunctie.
 
-###### Referentiële transparantie
+#### Referentiële transparantie
 
 
 #### Interessante Bronnen
