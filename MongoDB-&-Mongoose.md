@@ -161,6 +161,24 @@ Virtuele eigenschappen zijn documenteigenschappen die je kunt ophalen en instell
 Een schema kan ook instantiemethoden, statische methoden en query-helpers bevatten. De instantie- en statische methoden zijn vergelijkbaar, maar met het duidelijke verschil dat een instantiemethode is gekoppeld aan een bepaald record en toegang heeft tot het huidige object. Met Query-helpers kunt u mongoose's chainable query builder-API uitbreiden (u kunt bijvoorbeeld een query "byName" toevoegen naast de methoden find (), findOne () en findById ()).
 
 #### Using models
+Als je eenmaal een schema hebt gemaakt, kun je het gebruiken om modellen te maken. Het model vertegenwoordigt een verzameling documenten in de database die je kunt doorzoeken, terwijl de instanties van het model individuele documenten vertegenwoordigen die je kunt opslaan en ophalen.
+
+Hieronder een kort overzicht. [Modellen (Mongoose-documenten)](https://mongoosejs.com/docs/models.html).
+
+##### Creating and modifying documents
+Om een ​​record te maken, kunt u een exemplaar van het model definiëren en vervolgens save() aanroepen. 
+
+```js
+// Create an instance of model SomeModel
+var awesome_instance = new SomeModel({ name: 'awesome' });
+
+// Save the new model instance, passing a callback
+awesome_instance.save(function (err) {
+  if (err) return handleError(err);
+  // saved!
+});
+```
+
 
 
 
