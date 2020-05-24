@@ -2,8 +2,6 @@
 
 Tijdens het vak Real Time Web werd er sterk aangeraden om de data op te slaan in een database. Ik ben hier tijdens dit vak wel aan begonnen, en heb de database ook opgezet. Door tijdnood heb ik uiteindelijk geen data in de database opgeslagen. Tijdens de Meesterproef wil ik met mijn team ook aan de slag met een database, dus het leek me verstandig om mijzelf hier alvast op voor te bereiden. 
 
-Ik heb hier een tutorial over gevonden op [Free Code Camp](https://www.freecodecamp.org/learn/). Deze wil ik gaan volgen en ik zal mijn ervaringen delen. 
-
 #### Introduction to the MongoDB and Mongoose Challenges
 
 MongoDB is een database die gegevensrecords (documenten) opslaat voor gebruik door een applicatie. Mongo is een niet-relationele "NoSQL" -database. Dit betekent dat Mongo alle bijbehorende gegevens opslaat in één record, in plaats van het op te slaan in veel vooraf ingestelde tabellen zoals in een SQL-database. Enkele voordelen van dit opslagmodel zijn:
