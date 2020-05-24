@@ -338,36 +338,36 @@ Als eerste gaan we een MongoDB-database opzetten die we kunnen gebruiken om de b
 <img width="633" alt="1" src="https://user-images.githubusercontent.com/45422060/82750653-ce0dbb00-9db1-11ea-8bf4-556f3791ffd5.png">
 
 2. Hiermee wordt het scherm Nieuw cluster maken geopend.
-<img width="635" alt="2" src="https://user-images.githubusercontent.com/45422060/82750657-d108ab80-9db1-11ea-9ea7-24ce875b544f.png">
+<img width="635" alt="2" src="https://user-images.githubusercontent.com/45422060/82750657-d108ab80-9db1-11ea-9ea7-24ce875b544f.png"> <br>
 * Kies een cloudprovider wanneer u MongoDB Atlas gebruikt.
 * Selecteer een provider in het gedeelte Cloudprovider en regio. Verschillende providers bieden verschillende regio's aan.
 * Selecteer een regio die is gemarkeerd als "GRATIS TIER BESCHIKBAAR".
 * Klik op de knop "create Cluster" (het maken van het cluster duurt enkele minuten).
 
 3. Je komt terug op het overzicht van de clusters
-<img width="634" alt="3" src="https://user-images.githubusercontent.com/45422060/82750659-d239d880-9db1-11ea-9519-4e20d1752966.png">
+<img width="634" alt="3" src="https://user-images.githubusercontent.com/45422060/82750659-d239d880-9db1-11ea-9519-4e20d1752966.png"> <br>
 Klik op de button "Collections"
 
 4. Hierdoor worden de collections geopend
-<img width="634" alt="4" src="https://user-images.githubusercontent.com/45422060/82750661-d2d26f00-9db1-11ea-9ea0-eda90a1fde08.png">
+<img width="634" alt="4" src="https://user-images.githubusercontent.com/45422060/82750661-d2d26f00-9db1-11ea-9ea0-eda90a1fde08.png"> <br>
 Klik op de "Add My Own Data" button.
 
 5. Hierdoor wordt het scherm geopend om een database aan te maken
-<img width="421" alt="5" src="https://user-images.githubusercontent.com/45422060/82750662-d2d26f00-9db1-11ea-83c2-463f10ced584.png">
+<img width="421" alt="5" src="https://user-images.githubusercontent.com/45422060/82750662-d2d26f00-9db1-11ea-83c2-463f10ced584.png"> <br>
 
 * Voer de naam voor de nieuwe database in als "local_library".
 * Voer de naam van de collectie in als "Collectie0".
 * Klik op de button "Create" om de database aan te maken
 
 6. Je komt terug op de collection pagina, maar nu is de database aangemaakt
-<img width="637" alt="6" src="https://user-images.githubusercontent.com/45422060/82750663-d36b0580-9db1-11ea-9927-f323ec8d77ac.png">
+<img width="637" alt="6" src="https://user-images.githubusercontent.com/45422060/82750663-d36b0580-9db1-11ea-9927-f323ec8d77ac.png"> <br>
 Klik op de overview tab
 
 7. Klik op de "Connect" button
-<img width="637" alt="7" src="https://user-images.githubusercontent.com/45422060/82750664-d4039c00-9db1-11ea-9b62-e1278ab1d703.png">
+<img width="637" alt="7" src="https://user-images.githubusercontent.com/45422060/82750664-d4039c00-9db1-11ea-9b62-e1278ab1d703.png"> <br>
 
 8. Hierdoor wordt het scherm: "Connect to cluster" geopend
-<img width="635" alt="8" src="https://user-images.githubusercontent.com/45422060/82750666-d4039c00-9db1-11ea-861f-54303b2bc1e5.png">
+<img width="635" alt="8" src="https://user-images.githubusercontent.com/45422060/82750666-d4039c00-9db1-11ea-861f-54303b2bc1e5.png"> <br>
 
 * Klik op de knop "Add a new IP-adress", voer 0.0.0.0/0 in voor het IP-adres en klik op de knop "Add IP-adres".
 Opmerking: het is een goede gewoonte om de IP-adressen te beperken die verbinding kunnen maken met uw database en andere bronnen. Hier staan ​​we overal een verbinding toe omdat we niet weten waar het verzoek na implementatie vandaan komt.
@@ -379,11 +379,11 @@ Opmerking: gebruik geen speciale tekens in uw MongoDB-gebruikerswachtwoord, omda
 * Klik op de knop "Choose a connection method".
 
 9. Je zou nu de "Choose connection" tab moeten kunnen aanklikken
-<img width="637" alt="9" src="https://user-images.githubusercontent.com/45422060/82750667-d49c3280-9db1-11ea-9c65-902db0b83383.png">
+<img width="637" alt="9" src="https://user-images.githubusercontent.com/45422060/82750667-d49c3280-9db1-11ea-9c65-902db0b83383.png"> <br>
 Klik op "Connect your application"
 
 10.
-<img width="635" alt="10" src="https://user-images.githubusercontent.com/45422060/82750668-d49c3280-9db1-11ea-9746-960305ff8e22.png">
+<img width="635" alt="10" src="https://user-images.githubusercontent.com/45422060/82750668-d49c3280-9db1-11ea-9746-960305ff8e22.png"> <br>
 
 * Klik op de knop "Copy" om de verbindingsreeks te kopiëren.
 * Bewaar deze string ergens veilig.
