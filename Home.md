@@ -1,4 +1,5 @@
-Welkom op mijn Weekly Nerd!
+## Welkom op mijn Weekly Nerd! 
+In deze minor was het de bedoeling om iedere week een gastcollege of workshop van bedrijven en opdrachtgevers te krijgen. Soms op school, en soms gingen we bij de bedrijven op bezoek. Vanwege corona is het hier bij in geschoten, maar ik heb wel 3 colleges en workshops kunnen volgen, en daarnaast zelf nog 3 artikelen geschreven.
 
 ### Colleges en workshops
 
