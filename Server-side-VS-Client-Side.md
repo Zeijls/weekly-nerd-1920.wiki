@@ -2,22 +2,21 @@
 
 #### Inleiding
 
-Voor het vak Progressive Web Apps gaan we een applicatie die Client Side was gerenderd ombouwen naar een server side gerenderde pagina. Om goed te kunnen begrijpen wat hier precies gebeurd wil ik weten wat nou precies het verschil is tussen deze twee manieren van renderen.
+Voor het vak Progressive Web Apps gaan we een applicatie die Client Side was gerenderd ombouwen naar een server side gerenderde pagina. Om dit vak goed te kunnen volgen wil ik precies weten wat de verschillen zijn tussen deze twee manieren van renderen.
 
-Sinds het begin van de tijd was de conventionele methode om uw HTML op een scherm te krijgen, het gebruik van server-side rendering. Het was de enige manier. U laadde uw .html-pagina's op uw server, vervolgens ging uw server en veranderde ze in nuttige documenten in de browsers van uw gebruikers. Je zou kunnen stellen dat websites tegenwoordig meer lijken op applicaties die zich voordoen als websites. Het web is gewoon een stuk geavanceerder dan vroeger.
+Sinds het begin van de tijd was de conventionele methode om je HTML op een scherm te krijgen, het gebruik van server-side rendering. Het was de enige manier. Je laadde je .html-pagina's op de server, vervolgens ging de server draaien en veranderde ze in nuttige documenten in de browsers van jouw gebruikers. Je zou kunnen stellen dat websites tegenwoordig meer lijken op applicaties die zich voordoen als websites. Het web is gewoon een stuk geavanceerder dan vroeger.
 
 #### Server side renderen
 
 Hoe server-side rendering werkt
-Server-side rendering is de meest gebruikelijke methode om informatie op het scherm weer te geven. Het werkt door HTML-bestanden op de server om te zetten in bruikbare informatie voor de browser.Telkens wanneer u een website bezoekt, doet uw browser een verzoek aan de server die de inhoud van de website bevat. Het verzoek duurt meestal maar een paar milliseconden, maar dat hangt uiteindelijk af van een groot aantal factoren:
+Server-side rendering is de meest gebruikelijke methode om informatie op het scherm weer te geven. Het werkt door HTML-bestanden op de server om te zetten in bruikbare informatie voor de browser. Telkens wanneer je een website bezoekt, doet de browser een verzoek aan de server die de inhoud van de website bevat. Het verzoek duurt meestal maar een paar milliseconden, maar dat hangt uiteindelijk af van veel verschillende factoren:
 
-- Uw internetsnelheid
+- De internetsnelheid
 - De locatie van de server
 - Hoeveel gebruikers toegang tot de site proberen te krijgen
 - Hoe geoptimaliseerd de website is
-  (om er maar een paar te noemen)
 
-Zodra het verzoek is verwerkt, krijgt uw browser de volledig gerenderde HTML terug en wordt deze op het scherm weergegeven. Als u vervolgens besluit om een ​​andere pagina op de website te bezoeken, zal uw browser opnieuw een verzoek om de nieuwe informatie indienen. Dit gebeurt elke keer dat u een pagina bezoekt waarvan uw browser geen gecachte versie heeft.
+Zodra het verzoek is verwerkt, krijgt de browser de volledig gerenderde HTML pagina terug en wordt deze op het scherm weergegeven. Als je vervolgens besluit om een ​​andere pagina op de website te bezoeken, zal de browser opnieuw een verzoek voor de nieuwe informatie indienen. Dit gebeurt elke keer dat je een pagina bezoekt waarvan de browser geen gecachte versie heeft.
 
 Het maakt niet uit of de nieuwe pagina maar een paar items heeft die anders zijn dan de huidige pagina, de browser zal om de hele nieuwe pagina vragen en alles vanaf de grond opnieuw weergeven.
 
