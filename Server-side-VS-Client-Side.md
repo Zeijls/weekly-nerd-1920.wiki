@@ -20,17 +20,17 @@ Zodra het verzoek is verwerkt, krijgt de browser de volledig gerenderde HTML pag
 
 Het maakt niet uit of de nieuwe pagina maar een paar items heeft die anders zijn dan de huidige pagina, de browser zal om de hele nieuwe pagina vragen en alles vanaf de grond opnieuw weergeven.
 
-#### Voordeel server side renderen
+#### Voordelen server side renderen
 
-Het is super goed voor de SEO doordat de inhoud al aanwezig is voordat je hem hebt ontvangen. Hierdoor kunnen zoekmachines deze indexeren en prima doorzoeken. Dit is niet het geval bij client side renderen. (niet zo eenvoudig in iedergeval)
+Het is goed voor de SEO doordat de inhoud al aanwezig is voordat je hem hebt ontvangen. Hierdoor kunnen zoekmachines deze indexeren en makkelijk doorzoeken. Dit is niet het geval bij client side renderen. (niet zo eenvoudig in iedergeval)
 
-#### Nadeel server side renderen
+#### Nadelen server side renderen
 
-Iedere pagina wordt compleet opnieuw geladen, ook al wordt er maar 1 woord aangepast. Hierdoor kan het super lang duren voordat de pagina is geladen. De website kan hier ontzettend sloom van worden.
+Iedere pagina wordt compleet opnieuw geladen, ook al wordt er maar 1 woord aangepast. Hierdoor kan het super lang duren voordat de pagina is geladen. De website kan hier sloom van worden.
 
 #### Client Side renderen
 
-Wanneer ontwikkelaars praten over rendering aan de clientzijde, hebben ze het over het renderen van inhoud in de browser met JavaScript. Dus in plaats van alle inhoud uit het HTML-document zelf te halen, krijg je een kaal HTML-document met een JavaScript-bestand dat de rest van de site via de browser zal weergeven.
+Wanneer ontwikkelaars praten over rendering aan de clientside, hebben ze het over het renderen van inhoud in de browser met JavaScript. Dus in plaats van alle inhoud uit het HTML-document zelf te halen, krijg je een kaal HTML-document met een JavaScript-bestand dat de rest van de site via de browser zal weergeven.
 
 Dit is een relatief nieuwe benadering voor het renderen van websites en het werd pas echt populair toen JavaScript-bibliotheken het begonnen op te nemen in hun stijl van ontwikkeling. Enkele opvallende voorbeelden zijn Vue.js en React.js.
 
@@ -55,11 +55,11 @@ Dit is een relatief nieuwe benadering voor het renderen van websites en het werd
 
 Er zijn een aantal grote verschillen in de werking van client side renderen. Om te beginnen, in plaats van de inhoud in het HTML-bestand te hebben, heb je een container-div met een id van root. Je hebt ook twee scriptelementen direct boven de afsluitende body-tag. Een die de Vue.js JavaScript-bibliotheek laadt en een die een bestand met de naam app.js. laadt.
 
-Dit is radicaal anders dan het gebruik van server-side rendering omdat de server nu alleen verantwoordelijk is voor het laden van het kale minpuntje van de website. De belangrijkste boilerplate. Al het andere wordt afgehandeld door een JavaScript-bibliotheek aan de clientside, in dit geval Vue.js en aangepaste JavaScript-code.
+Dit is anders dan het gebruik van server-side rendering omdat de server nu alleen verantwoordelijk is voor het laden van het kale minpuntje van de website. De belangrijkste boilerplate. Al het andere wordt afgehandeld door een JavaScript-bibliotheek aan de clientside, in dit geval Vue.js en aangepaste JavaScript-code.
 
-Als je alleen met de bovenstaande code een verzoek indient bij de URL, krijgt u een leeg scherm. Er hoeft niets te worden geladen omdat de daadwerkelijke inhoud moet worden weergegeven met JavaScript.
+Als je alleen met de bovenstaande code een verzoek indient bij de URL, krijgt je een leeg scherm. Er hoeft niets te worden geladen omdat de daadwerkelijke inhoud moet worden weergegeven met JavaScript.
 
-Om dat op te lossen, plaatst u de volgende coderegels in het app.js-bestand.
+Om dat op te lossen, plaatst je de volgende coderegels in het app.js-bestand.
 
 ```js
 
@@ -94,13 +94,13 @@ var data = {
 
 ```
 
-Als u nu de URL bezoekt, ziet u dezelfde inhoud als in het voorbeeld aan de serverside. Het belangrijkste verschil is dat als je op de link op de pagina klikt om meer inhoud te laden, de browser geen nieuw verzoek aan de server zal doen. Je geeft items weer met de browser, dus deze gebruikt in plaats daarvan JavaScript om de nieuwe inhoud te laden en Vue.js zorgt ervoor dat alleen de nieuwe inhoud wordt weergegeven. Al het andere wordt met rust gelaten.
+Als je nu de URL bezoekt, ziet je dezelfde inhoud als in het voorbeeld aan de serverside. Het belangrijkste verschil is dat als je op de link op de pagina klikt om meer inhoud te laden, de browser geen nieuw verzoek aan de server zal doen. Je geeft items weer met de browser, dus deze gebruikt in plaats daarvan JavaScript om de nieuwe inhoud te laden en Vue.js zorgt ervoor dat alleen de nieuwe inhoud wordt weergegeven. Al het andere wordt met rust gelaten.
 
 Dit is veel sneller omdat je slechts een heel klein deel van de pagina laadt om de nieuwe inhoud op te halen, in plaats van de hele pagina te laden.
 
-Er zijn echter enkele compromissen met het gebruik van client-side rendering. Omdat de inhoud niet wordt weergegeven totdat de pagina in de browser is geladen, zal SEO voor de website een hit worden. Er zijn manieren om dit te omzeilen, maar het is niet zo eenvoudig als bij het renderen op de server.
+Er zijn echter enkele compromissen met het gebruik van client-side rendering. Omdat de inhoud niet wordt weergegeven totdat de pagina in de browser is geladen, zal SEO voor de website minder goed werken. Er zijn manieren om dit te omzeilen, maar het is niet zo eenvoudig als bij het renderen op de server.
 
-Een ander ding om in gedachten te houden is dat uw website / applicatie niet kan laden totdat ALLE JavaScript naar de browser is gedownload. Logisch, want het bevat alle inhoud die nodig is. Als uw gebruikers een trage internetverbinding gebruiken, kan dit de aanvankelijke laadtijd een beetje lang maken.
+Een ander ding om in gedachten te houden is dat de website / applicatie niet kan laden totdat ALLE JavaScript naar de browser is gedownload. Logisch, want het bevat alle inhoud die nodig is. Als de gebruikers een trage internetverbinding gebruiken, kan dit de laadtijd lang maken.
 
 #### Voor en nadelen van de verschillende aanpak
 
