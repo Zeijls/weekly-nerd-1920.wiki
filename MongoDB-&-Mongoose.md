@@ -54,9 +54,9 @@ db.on('error', console.error.bind(console, 'MongoDB connection error:'));
 
 > Defining and Creating models
 
-Modellen worden gedefinieerd met behulp van de Schema-interface. Met het schema kunt je de velden definiëren die in elk document zijn opgeslagen, samen met hun validatievereisten en standaardwaarden. 
+Modellen worden gedefinieerd met behulp van de Schema-interface. Met het schema kun je de velden definiëren die in elk document zijn opgeslagen, samen met hun validatievereisten en standaardwaarden. 
 
-Schema's worden vervolgens "gecompileerd" in modellen met behulp van de mongoose.model () - methode. Zodra je een model hebt, kunt je het gebruiken om objecten van het gegeven type te vinden, te maken, bij te werken en te verwijderen.
+Schema's worden vervolgens "gecompileerd" in modellen met behulp van de mongoose.model () - methode. Zodra je een model hebt, kun je het gebruiken om objecten van het gegeven type te vinden, te maken, bij te werken en te verwijderen.
 
 ##### Schema's definiëren
 Hieronder kun je zien hoe je een schema kunt definiëren. Eerst heb je require() mongoose nodig en gebruik vervolgens de Schema-constructor om een ​​nieuwe schema-instantie te maken, waarin de verschillende velden erin worden gedefinieerd in de objectparameter van de constructor.
@@ -111,7 +111,7 @@ var schema = new Schema(
 > Schema Types
 * ObjectId: vertegenwoordigt specifieke instanties van een model in de database. Een boek kan dit bijvoorbeeld gebruiken om het auteurobject te vertegenwoordigen. Deze bevat in feite de unieke ID (_id) voor het opgegeven object. We kunnen de methode populate () gebruiken om de bijbehorende informatie in te halen wanneer dat nodig is.
 * Gemengd: een willekeurig schematype.
-* []: Een reeks items. U kunt JavaScript-arraybewerkingen uitvoeren op deze modellen (push, pop, unshift, enz.). De bovenstaande voorbeelden tonen een array met objecten zonder een gespecificeerd type en een array met String-objecten, maar u kunt een array met elk type object hebben.
+* []: Een reeks items. Je kunt JavaScript-arraybewerkingen uitvoeren op deze modellen (push, pop, unshift, enz.). De bovenstaande voorbeelden tonen een array met objecten zonder een gespecificeerd type en een array met String-objecten, maar u kunt een array met elk type object hebben.
 
 De code toont ook beide manieren om een ​​veld te declareren:
 
@@ -134,7 +134,7 @@ Alle SchemaTypes hebben de ingebouwde vereiste validator. Dit wordt gebruikt om 
 ** enum: specificeert de set toegestane waarden voor het veld.
 ** match: specificeert een reguliere expressie waaraan de string moet voldoen.
 ** maxlength en minlength voor de string.
-Het onderstaande voorbeeld (enigszins gewijzigd ten opzichte van de Mongoose-documenten) laat zien hoe u enkele validatortypes en foutmeldingen kunt specificeren:
+Het onderstaande voorbeeld (enigszins gewijzigd ten opzichte van de Mongoose-documenten) laat zien hoe je enkele validatortypes en foutmeldingen kunt specificeren:
 
 ```js
 var breakfastSchema = new Schema({
@@ -156,7 +156,7 @@ var breakfastSchema = new Schema({
 Virtuele eigenschappen zijn documenteigenschappen die je kunt ophalen en instellen, maar die niet worden behouden voor MongoDB. De getters zijn handig voor het opmaken of combineren van velden, terwijl setters handig zijn voor het decomponeren van een enkele waarde in meerdere waarden voor opslag. Het voorbeeld in de documentatie construeert (en deconstrueert) een virtuele naam met volledige naam uit een voor- en achternaam, wat gemakkelijker en overzichtelijker is dan het construeren van een volledige naam telkens wanneer deze in een sjabloon wordt gebruikt.
 
 ##### Methods and query helpers
-Een schema kan ook instantiemethoden, statische methoden en query-helpers bevatten. De instantie- en statische methoden zijn vergelijkbaar, maar met het duidelijke verschil dat een instantiemethode is gekoppeld aan een bepaald record en toegang heeft tot het huidige object. Met Query-helpers kunt u mongoose's chainable query builder-API uitbreiden (u kunt bijvoorbeeld een query "byName" toevoegen naast de methoden find (), findOne () en findById ()).
+Een schema kan ook instantiemethoden, statische methoden en query-helpers bevatten. De instantie- en statische methoden zijn vergelijkbaar, maar met het duidelijke verschil dat een instantiemethode is gekoppeld aan een bepaald record en toegang heeft tot het huidige object. Met Query-helpers kun je mongoose's chainable query builder-API uitbreiden (je kunt bijvoorbeeld een query "byName" toevoegen naast de methoden find (), findOne () en findById ()).
 
 #### Using models
 Als je eenmaal een schema hebt gemaakt, kun je het gebruiken om modellen te maken. Het model vertegenwoordigt een verzameling documenten in de database die je kunt doorzoeken, terwijl de instanties van het model individuele documenten vertegenwoordigen die je kunt opslaan en ophalen.
@@ -236,7 +236,7 @@ query.exec(function (err, athletes) {
 ```
 
 
-De find () -methode haalt alle overeenkomende records op, maar vaak wilt je maar één match. De volgende methodenquery voor één record:
+De find () -methode haalt alle overeenkomende records op, maar vaak wil je maar één match. De volgende methodenquery voor één record:
 
 * findById (): Vindt het document met de opgegeven id (elk document heeft een unieke id).
 * findOne (): Zoekt een enkel document dat voldoet aan de opgegeven criteria.
@@ -245,7 +245,7 @@ De find () -methode haalt alle overeenkomende records op, maar vaak wilt je maar
 ##### Working with related documents — population
 Het is mogelijk verwijzingen te maken van het ene document naar het andere door middel van ObjectId-Schemafield. Het veld slaat de id van het gerelateerde model op. Als je de inhoud van het bijbehorende document nodig hebt, kun je de methode populate() in een query gebruiken om de id te vervangen door de gegevens.
 
-Dit schema defineert auteurs en verhalen. Elke auteur kan meerdere verhalen hebben, die we vertegenwoordigen als een reeks Objectid. Elk verhaal kan 1 auteur hebben. De "ref" vertelt het schema welk model er aan het veld kan worden toegewezen. 
+Dit schema defineert auteurs en verhalen. Elke auteur kan meerdere verhalen hebben, die we vertegenwoordigen als een reeks ObjectId. Elk verhaal kan 1 auteur hebben. De "ref" vertelt het schema welk model er aan het veld kan worden toegewezen. 
 
 ```js
 var mongoose = require('mongoose')
@@ -286,7 +286,7 @@ bob.save(function (err) {
 });
 ```
 
-Om de auteurinformatie in de verhaalresultaten te krijgen gebruiken we populate ().
+Om de auteursinformatie in de verhaalresultaten te krijgen gebruiken we populate ().
 
 ```js
 Story
@@ -536,7 +536,7 @@ Om te testen of alles goed werkt, voeren we een onafhankelijk script uit om item
 
 > node populatedb <your mongodb url>
 
-5. Het script moet doorlopen tot aan de voltooiing en items weergeven zoals deze in de terminal worden gemaakt.
+5. Het script moet doorlopen tot aan de voltooing en items weergeven zoals deze in de terminal worden gemaakt.
 
 Als eerste moet een een account aanmaken op [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register). 
 #### Interessante bronnnen
