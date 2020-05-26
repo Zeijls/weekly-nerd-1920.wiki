@@ -27,7 +27,7 @@ Stel je voor dat we een functie willen implementeren die de oppervlakte van een 
 ```
 
 Stel je voor dat sommige wiskundigen ontdekken dat de PI-waarde eigenlijk 42 is.
-Onze onzuivere functie resulteert nu in 10 _ 10 _ 42 = 4200. Voor dezelfde parameter (radius = 10) hebben we een ander resultaat.
+De onzuivere functie resulteert nu in 10 _ 10 _ 42 = 4200. Voor dezelfde parameter (radius = 10) hebben we een ander resultaat.
 
 ```js
 (def PI 3.14)
@@ -86,8 +86,7 @@ counter ;; 1
 ```
 De counter waarde geeft 2 terug, maar de tellerwaarde is nog steeds hetzelfde. De functie geeft de verhoogde waarde terug zonder hier de waarde van zijn variabele voor te wijzigen. 
 
-Met de bovenstaande regels is iedere functie geisoleerd, en kan hij geen invloed uitoefenen op andere delen van het systeem. Pure functies zijn stabiel, consistent en voorspelbaar. Met dezelfde parameters geven de functies altijd hetzelfde resultaat. 
-
+Met de bovenstaande regels is iedere functie geïsoleerd, en kan hij geen invloed uitoefenen op andere delen van het systeem. Pure functies zijn stabiel, consistent en voorspelbaar. Met dezelfde parameters geven de functies altijd hetzelfde resultaat. 
 
 #### Voordelen pure functies
 Het is makkelijk om pure functies te testen met verschillende contexten. 
@@ -214,7 +213,7 @@ De operator -> neemt de string en geeft deze door aan de trimfunctie. En dan wor
 #### Referentiële transparantie
 
 Het idee van functies als eersteklas entiteiten is dat functies ook als waarden worden behandeld en als gegevens worden gebruikt.
-In Clojure is het gebruikelijk om defn te gebruiken om functies te definiëren, maar dit is slechts syntactische suiker voor (def foo (fn ...)). fn retourneert de functie zelf. defn retourneert een var die naar een functieobject verwijst.
+In Clojure is het gebruikelijk om defn te gebruiken om functies te definiëren, (def foo (fn ...)). fn retourneert de functie zelf. defn retourneert een var die naar een functieobject verwijst.
 Functioneert als eersteklas entiteiten kunnen:
 - Verwijzen vanuit constanten en variabelen
 - Doorgeven als een parameter aan andere functies
