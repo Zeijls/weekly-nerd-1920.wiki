@@ -14,7 +14,7 @@ Een functie is puur zodra het aan de volgende eisen voldoet:
 
 ###### Het geeft hetzelfde resultaat als het dezelfde argumenten mee krijgt.
 
-Stel je voor dat we een functie willen implementeren die de oppervlakte van een cirkel berekent. Een onzuivere functie krijgt straal als parameter en berekent vervolgens straal _ straal _ PI. In Clojure komt de operator op de eerste plaats, dus radius _ radius _ PI wordt (\* radius radius PI):
+Stel je voor dat we een functie willen implementeren die de oppervlakte van een cirkel berekent. Een onzuivere functie krijgt straal als parameter en berekent vervolgens straal _ straal _ PI. In [Clojure](https://clojure.org/) komt de operator op de eerste plaats, dus radius _ radius _ PI wordt (\* radius radius PI):
 
 ```js
 (def PI 3.14)
@@ -323,3 +323,4 @@ console.log(totalAmount); // 120
 * [What is FP?](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0)
 * [Learning FB with JS](https://www.youtube.com/watch?v=e-5obm1G_FY)
 * [Functional-light-programming](https://medium.com/@vincentkempers_/functional-light-programming-helped-me-a-lot-99856a9ac0ff)
+* [Clojure](https://clojure.org/)
